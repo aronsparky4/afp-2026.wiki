@@ -1,5 +1,3 @@
-# Documentációk oldala
-
 ## Oldal tartalmai: 
 * Funkcionális specifikációk
 * Rendszerterv
